@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="Trimless vs. Trim-Cap Front-Lit Channel Letter Construction">
+  <title>Trimless vs. Trim-Cap Front-Lit Channel Letter Construction</title>
+  <desc>Structural edge cutaway comparing seamless flush-bonded trimless faces against traditional plastic jewelite trim caps</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141615"/>
+      <stop offset="100%" stop-color="#1e201e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b9934c"/>
+      <stop offset="50%" stop-color="#ebd29b"/>
+      <stop offset="100%" stop-color="#a8813c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd58a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffbe5c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffbe5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dff2ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#9bd0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9bd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect x="28" y="24" width="1144" height="672" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#d4b375" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">HALOFORGE ENGINEERING SPEC</text>
+  <text x="58" y="104" fill="#f6f4ee" font-family="Plus Jakarta Sans,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">Trimless vs. Trim-Cap Front-Lit Channel Letter Construction</text>
+  <text x="58" y="132" fill="#a8a69e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Structural edge cutaway comparing seamless flush-bonded trimless faces against traditional plastic jewelite trim caps</text>
+  <line x1="58" y1="152" x2="1142" y2="152" stroke="#ffffff" stroke-opacity="0.12"/>
+  
+  <!-- LEFT: TRIMLESS -->
+  <rect x="58" y="176" width="522" height="450" rx="8" fill="#1a1c1b" stroke="#d4b375" stroke-width="1.6"/>
+  <text x="84" y="210" fill="#ebd29b" font-family="Inter,Arial" font-size="16" font-weight="700">TRIMLESS CHANNEL LETTER (HaloForge Standard)</text>
+  <!-- Edge cutaway -->
+  <rect x="130" y="256" width="210" height="190" fill="#232524" stroke="#6b7280"/>
+  <!-- 304 Stainless Return + internal ledge -->
+  <path d="M 130 256 L 340 256 L 340 272 L 146 272 L 146 430 L 340 430 L 340 446 L 130 446 Z" fill="url(#steel)"/>
+  <!-- Flush CNC Acrylic Face -->
+  <rect x="318" y="272" width="22" height="158" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+  <!-- LEDs inside -->
+  <rect x="156" y="294" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <rect x="156" y="338" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <rect x="156" y="382" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <!-- Light rays -->
+  <line x1="344" y1="305" x2="395" y2="290" stroke="#e0f2fe" stroke-width="2"/>
+  <line x1="344" y1="351" x2="405" y2="351" stroke="#e0f2fe" stroke-width="2"/>
+  <line x1="344" y1="397" x2="395" y2="412" stroke="#e0f2fe" stroke-width="2"/>
+  <!-- Callouts -->
+  <text x="415" y="286" fill="#6ee7b7" font-family="Inter,Arial" font-size="13.5" font-weight="700">0 mm Plastic Seam</text>
+  <text x="415" y="306" fill="#a8a69e" font-family="Inter,Arial" font-size="12">CNC acrylic sits flush</text>
+  <text x="415" y="324" fill="#a8a69e" font-family="Inter,Arial" font-size="12">inside welded metal edge</text>
+  <text x="415" y="366" fill="#f6f4ee" font-family="Inter,Arial" font-size="13" font-weight="600">Crisp Daytime Detail</text>
+  <text x="415" y="386" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Ideal for eye-level</text>
+  <text x="415" y="404" fill="#a8a69e" font-family="Inter,Arial" font-size="12">boutiques &amp; clinics</text>
+  <text x="84" y="492" fill="#d1d5db" font-family="Inter,Arial" font-size="13">• Clean 1.5–2mm precision metal rim — zero chunky plastic molding</text>
+  <text x="84" y="518" fill="#d1d5db" font-family="Inter,Arial" font-size="13">• Handles narrow strokes, serif logos &amp; intricate icons cleanly</text>
+  <text x="84" y="544" fill="#ebd29b" font-family="Inter,Arial" font-size="13" font-weight="600">• Recommended for storefronts viewed within 5–40 meters</text>
+
+  <!-- RIGHT: TRIM CAP -->
+  <rect x="620" y="176" width="522" height="450" rx="8" fill="#1a1c1b" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="646" y="210" fill="#9ca3af" font-family="Inter,Arial" font-size="16" font-weight="700">TRADITIONAL TRIM-CAP LETTER (Plastic Edge Trim)</text>
+  <rect x="692" y="256" width="210" height="190" fill="#232524" stroke="#6b7280"/>
+  <path d="M 692 256 L 902 256 L 902 272 L 708 272 L 708 430 L 902 430 L 902 446 L 692 446 Z" fill="#64748b"/>
+  <!-- Acrylic face + chunky plastic trim cap -->
+  <rect x="886" y="272" width="16" height="158" fill="#ffffff"/>
+  <path d="M 886 248 L 914 248 L 914 294 L 898 294 L 898 264 L 886 264 Z" fill="#ef4444"/>
+  <path d="M 886 454 L 914 454 L 914 408 L 898 408 L 898 438 L 886 438 Z" fill="#ef4444"/>
+  <rect x="718" y="294" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <rect x="718" y="338" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <rect x="718" y="382" width="16" height="32" rx="2" fill="#60a5fa"/>
+  <!-- Callouts -->
+  <text x="936" y="276" fill="#fca5a5" font-family="Inter,Arial" font-size="13.5" font-weight="700">19–25mm Plastic Trim Cap</text>
+  <text x="936" y="296" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Visible protruding lip around</text>
+  <text x="936" y="314" fill="#a8a69e" font-family="Inter,Arial" font-size="12">perimeter of every letter</text>
+  <text x="936" y="366" fill="#e2e8f0" font-family="Inter,Arial" font-size="13" font-weight="600">When It Makes Sense</text>
+  <text x="936" y="386" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Very tall highway letters</text>
+  <text x="936" y="404" fill="#a8a69e" font-family="Inter,Arial" font-size="12">(600mm–1500mm+ tall)</text>
+  <text x="646" y="492" fill="#d1d5db" font-family="Inter,Arial" font-size="13">• Easy front face removal on giant highway-scale box letters</text>
+  <text x="646" y="518" fill="#fca5a5" font-family="Inter,Arial" font-size="13">• Visibly bulky up close on small/medium retail &amp; salon signs</text>
+  <text x="646" y="544" fill="#a8a69e" font-family="Inter,Arial" font-size="13">• Plastic trim color can weather faster than metal returns</text>
+
+  <line x1="58" y1="652" x2="1142" y2="652" stroke="#ffffff" stroke-opacity="0.10"/>
+  <text x="58" y="678" fill="#8e8d86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">haloforgesigns.com · 304 Stainless Steel Architectural Signage · Reference Blueprint (Exact dimensions confirmed on tailored CAD proof)</text>
+</svg>

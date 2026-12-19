@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="304 Stainless Steel Reverse Channel Letter (Halo-Lit) Cross-Section">
+  <title>304 Stainless Steel Reverse Channel Letter (Halo-Lit) Cross-Section</title>
+  <desc>Internal optical &amp; structural cutaway showing 1.2mm brushed shell, 30mm welded return, SMD2835 LEDs &amp; 20mm standoff glow</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141615"/>
+      <stop offset="100%" stop-color="#1e201e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b9934c"/>
+      <stop offset="50%" stop-color="#ebd29b"/>
+      <stop offset="100%" stop-color="#a8813c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd58a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffbe5c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffbe5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dff2ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#9bd0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9bd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect x="28" y="24" width="1144" height="672" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#d4b375" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">HALOFORGE ENGINEERING SPEC</text>
+  <text x="58" y="104" fill="#f6f4ee" font-family="Plus Jakarta Sans,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">304 Stainless Steel Reverse Channel Letter (Halo-Lit) Cross-Section</text>
+  <text x="58" y="132" fill="#a8a69e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Internal optical &amp; structural cutaway showing 1.2mm brushed shell, 30mm welded return, SMD2835 LEDs &amp; 20mm standoff glow</text>
+  <line x1="58" y1="152" x2="1142" y2="152" stroke="#ffffff" stroke-opacity="0.12"/>
+  
+  <!-- Wall -->
+  <rect x="110" y="200" width="76" height="410" fill="#323533" stroke="#52525b" stroke-width="1.5"/>
+  <text x="148" y="408" fill="#cbd5e1" font-family="Inter,Arial" font-size="14" font-weight="600" transform="rotate(-90 148 408)" text-anchor="middle">WALL SURFACE (PLASTER / STONE / SLATS)</text>
+  <!-- Halo light cone reflecting off wall -->
+  <ellipse cx="206" cy="405" rx="58" ry="178" fill="url(#halo)"/>
+  <!-- Standoff threaded studs -->
+  <rect x="186" y="302" width="74" height="12" fill="url(#steel)"/>
+  <rect x="186" y="496" width="74" height="12" fill="url(#steel)"/>
+  <rect x="144" y="304" width="42" height="8" fill="#9ca3af"/>
+  <rect x="144" y="498" width="42" height="8" fill="#9ca3af"/>
+  <!-- 12V Cable -->
+  <path d="M 272 405 L 154 405 L 154 585" fill="none" stroke="#f59e0b" stroke-width="4"/>
+  <!-- Rear Opal Acrylic Diffuser -->
+  <rect x="260" y="274" width="18" height="262" rx="2" fill="#fffbeb" stroke="#fde68a" stroke-width="1.5"/>
+  <!-- Hollow interior + SMD LED modules -->
+  <rect x="278" y="274" width="72" height="262" fill="#202220"/>
+  <rect x="330" y="302" width="14" height="36" rx="2" fill="#fbbf24"/>
+  <rect x="330" y="388" width="14" height="36" rx="2" fill="#fbbf24"/>
+  <rect x="330" y="474" width="14" height="36" rx="2" fill="#fbbf24"/>
+  <!-- 304 Stainless Shell (top, bottom, face) -->
+  <path d="M 278 264 L 368 264 L 368 546 L 278 546 L 278 534 L 354 534 L 354 276 L 278 276 Z" fill="url(#gold)" stroke="#f8e3b0" stroke-width="1.2"/>
+  <!-- Dimension callouts -->
+  <line x1="186" y1="226" x2="260" y2="226" stroke="#fbbf24" stroke-width="1.5"/>
+  <text x="223" y="218" fill="#fbbf24" font-family="Inter,Arial" font-size="13" font-weight="700" text-anchor="middle">20–25 mm</text>
+  <line x1="278" y1="226" x2="368" y2="226" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="323" y="218" fill="#93c5fd" font-family="Inter,Arial" font-size="13" font-weight="700" text-anchor="middle">30 mm Depth</text>
+
+  <!-- Right Callout Panel -->
+  <g font-family="Inter,Arial">
+    <line x1="368" y1="292" x2="476" y2="254" stroke="#ebd29b" stroke-width="1.2"/>
+    <text x="488" y="252" fill="#f6f4ee" font-size="16" font-weight="700">1. 1.2mm 304 Stainless Steel Face &amp; Laser-Welded Returns</text>
+    <text x="488" y="274" fill="#a8a69e" font-size="13.5">Available in Brushed Silver, Matte Black, PVD Gold, Brass &amp; Rose Gold.</text>
+
+    <line x1="344" y1="320" x2="476" y2="332" stroke="#fbbf24" stroke-width="1.2"/>
+    <text x="488" y="330" fill="#fde68a" font-size="16" font-weight="700">2. Rear-Firing High-CRI SMD2835 12V LED Modules</text>
+    <text x="488" y="352" fill="#a8a69e" font-size="13.5">3000K Warm, 4000K Neutral Clinical, or 6000K Daylight · Potted IP67 outdoor option.</text>
+
+    <line x1="268" y1="440" x2="476" y2="412" stroke="#fffbeb" stroke-width="1.2"/>
+    <text x="488" y="410" fill="#f6f4ee" font-size="16" font-weight="700">3. Frosted Opal Cast Acrylic Rear Diffuser Tray</text>
+    <text x="488" y="432" fill="#a8a69e" font-size="13.5">Eliminates raw LED diodes hotspots for an even architectural wall halo.</text>
+
+    <line x1="224" y1="502" x2="476" y2="492" stroke="#cbd5e1" stroke-width="1.2"/>
+    <text x="488" y="490" fill="#e2e8f0" font-size="16" font-weight="700">4. M4/M5 Stainless Standoff Studs + 1:1 Paper Drilling Blueprint</text>
+    <text x="488" y="512" fill="#a8a69e" font-size="13.5">Sets 20–25mm wall offset for optimal halo throw without glare.</text>
+
+    <line x1="210" y1="560" x2="476" y2="572" stroke="#f59e0b" stroke-width="1.2"/>
+    <text x="488" y="570" fill="#fbbf24" font-size="16" font-weight="700">5. Concealed Low-Voltage 12V DC Parallel Cable</text>
+    <text x="488" y="592" fill="#a8a69e" font-size="13.5">Feeds regional voltage-matched 12V DC driver (US/CA 110V · JP 100V · EU/UK/AU 230V; local specs confirmed per order).</text>
+  </g>
+
+  <line x1="58" y1="652" x2="1142" y2="652" stroke="#ffffff" stroke-opacity="0.10"/>
+  <text x="58" y="678" fill="#8e8d86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">haloforgesigns.com · 304 Stainless Steel Architectural Signage · Reference Blueprint (Exact dimensions confirmed on tailored CAD proof)</text>
+</svg>

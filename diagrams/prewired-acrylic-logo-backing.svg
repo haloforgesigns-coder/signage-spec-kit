@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="Pre-Wired Clear Acrylic Backing Panel — Front &amp; Wiring Architecture">
+  <title>Pre-Wired Clear Acrylic Backing Panel — Front &amp; Wiring Architecture</title>
+  <desc>Pre-aligned 304 stainless letters pre-wired to a single concealed 12V exit · 4 to 8 wall standoffs by width</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141615"/>
+      <stop offset="100%" stop-color="#1e201e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b9934c"/>
+      <stop offset="50%" stop-color="#ebd29b"/>
+      <stop offset="100%" stop-color="#a8813c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd58a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffbe5c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffbe5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dff2ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#9bd0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9bd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect x="28" y="24" width="1144" height="672" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#d4b375" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">HALOFORGE ENGINEERING SPEC</text>
+  <text x="58" y="104" fill="#f6f4ee" font-family="Plus Jakarta Sans,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">Pre-Wired Clear Acrylic Backing Panel — Front &amp; Wiring Architecture</text>
+  <text x="58" y="132" fill="#a8a69e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Pre-aligned 304 stainless letters pre-wired to a single concealed 12V exit · 4 to 8 wall standoffs by width</text>
+  <line x1="58" y1="152" x2="1142" y2="152" stroke="#ffffff" stroke-opacity="0.12"/>
+  
+  <!-- Backing Panel Front Elevation -->
+  <text x="86" y="186" fill="#93c5fd" font-family="Inter,Arial" font-size="13" font-weight="600">8–10mm CNC DIAMOND-POLISHED CLEAR CAST ACRYLIC PANEL</text>
+  <rect x="86" y="196" width="670" height="330" rx="10" fill="#93c5fd" fill-opacity="0.10" stroke="#93c5fd" stroke-width="2"/>
+  <!-- Corner Standoffs -->
+  <circle cx="116" cy="226" r="10" fill="url(#gold)" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="726" cy="226" r="10" fill="url(#gold)" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="116" cy="496" r="10" fill="url(#gold)" stroke="#fff" stroke-width="1.5"/>
+  <circle cx="726" cy="496" r="10" fill="url(#gold)" stroke="#fff" stroke-width="1.5"/>
+  <!-- Mid Standoffs (dashed for 900mm+) -->
+  <circle cx="421" cy="226" r="9" fill="none" stroke="#ebd29b" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <circle cx="421" cy="496" r="9" fill="none" stroke="#ebd29b" stroke-width="1.8" stroke-dasharray="3 2"/>
+  <!-- Halo behind letters -->
+  <ellipse cx="421" cy="360" rx="260" ry="70" fill="url(#halo)"/>
+  <!-- Concealed rear wire bus -->
+  <line x1="210" y1="364" x2="632" y2="364" stroke="#34d399" stroke-width="3" stroke-dasharray="6 4"/>
+  <circle cx="421" cy="364" r="11" fill="#065f46" stroke="#34d399" stroke-width="2.5"/>
+  <!-- Letters -->
+  <text x="421" y="378" fill="url(#gold)" font-family="Plus Jakarta Sans,Arial,sans-serif" font-size="68" font-weight="700" letter-spacing="10" text-anchor="middle">LUMINA</text>
+  <text x="421" y="420" fill="#e5e7eb" font-family="Inter,Arial" font-size="18" letter-spacing="8" text-anchor="middle">ARCHITECTURAL STUDIO</text>
+  <!-- Dimension bars -->
+  <line x1="86" y1="556" x2="756" y2="556" stroke="#d4b375" stroke-width="1.5"/>
+  <line x1="86" y1="546" x2="86" y2="566" stroke="#d4b375" stroke-width="1.5"/>
+  <line x1="756" y1="546" x2="756" y2="566" stroke="#d4b375" stroke-width="1.5"/>
+  <text x="421" y="580" fill="#ebd29b" font-family="Inter,Arial" font-size="14" font-weight="600" text-anchor="middle">Standard Widths: 500 mm (20") · 700 mm (28") · 900 mm (36") · 1200 mm (48") · 1500 mm (60")</text>
+
+  <!-- Right Spec Card -->
+  <rect x="794" y="196" width="348" height="398" rx="8" fill="#1a1c1b" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="820" y="232" fill="#ebd29b" font-family="Inter,Arial" font-size="16" font-weight="700">MOUNTING POINTS BY SIZE</text>
+  <text x="820" y="266" fill="#f6f4ee" font-family="Inter,Arial" font-size="14" font-weight="600">• 500 mm – 700 mm</text>
+  <text x="836" y="286" fill="#a8a69e" font-family="Inter,Arial" font-size="13">4 corner standoffs + 1 wire exit</text>
+  <text x="820" y="320" fill="#f6f4ee" font-family="Inter,Arial" font-size="14" font-weight="600">• 900 mm (36 in)</text>
+  <text x="836" y="340" fill="#a8a69e" font-family="Inter,Arial" font-size="13">4–6 standoffs (depends on aspect) + 1 wire</text>
+  <text x="820" y="374" fill="#f6f4ee" font-family="Inter,Arial" font-size="14" font-weight="600">• 1200 mm – 1500 mm</text>
+  <text x="836" y="394" fill="#a8a69e" font-family="Inter,Arial" font-size="13">6–8 standoffs for zero panel bow + 1 wire</text>
+  <line x1="820" y1="422" x2="1116" y2="422" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="820" y="454" fill="#6ee7b7" font-family="Inter,Arial" font-size="14" font-weight="700">SINGLE 12V DC POWER EXIT</text>
+  <text x="820" y="478" fill="#d1d5db" font-family="Inter,Arial" font-size="13">All individual letter leads pre-wired in</text>
+  <text x="820" y="498" fill="#d1d5db" font-family="Inter,Arial" font-size="13">parallel behind solid metal strokes to</text>
+  <text x="820" y="518" fill="#d1d5db" font-family="Inter,Arial" font-size="13">one central rear wire exit (hardwire</text>
+  <text x="820" y="538" fill="#d1d5db" font-family="Inter,Arial" font-size="13">or optional indoor wall plug cord).</text>
+  <text x="820" y="574" fill="#ebd29b" font-family="Inter,Arial" font-size="12.5">★ Rectangular or Logo-Contour CNC Cut</text>
+
+  <line x1="58" y1="652" x2="1142" y2="652" stroke="#ffffff" stroke-opacity="0.10"/>
+  <text x="58" y="678" fill="#8e8d86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">haloforgesigns.com · 304 Stainless Steel Architectural Signage · Reference Blueprint (Exact dimensions confirmed on tailored CAD proof)</text>
+</svg>

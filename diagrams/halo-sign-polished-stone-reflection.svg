@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" width="1200" height="720" role="img" aria-label="Halo-Lit Metal Logo Optics: Matte Wall vs. Polished Marble &amp; Porcelain Slab">
+  <title>Halo-Lit Metal Logo Optics: Matte Wall vs. Polished Marble &amp; Porcelain Slab</title>
+  <desc>Specular LED reflection control: frosted opal rear diffuser, 22–28 mm standoff calibration, and masonry anchor isolation</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#141615"/>
+      <stop offset="100%" stop-color="#1e201e"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b9934c"/>
+      <stop offset="50%" stop-color="#ebd29b"/>
+      <stop offset="100%" stop-color="#a8813c"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="50%" stop-color="#9ca3af"/>
+      <stop offset="100%" stop-color="#6b7280"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd58a" stop-opacity="0.85"/>
+      <stop offset="55%" stop-color="#ffbe5c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffbe5c" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coolglow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dff2ff" stop-opacity="0.9"/>
+      <stop offset="60%" stop-color="#9bd0ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#9bd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="720" fill="url(#bg)"/>
+  <rect width="1200" height="720" fill="url(#grid)"/>
+  <rect x="28" y="24" width="1144" height="672" rx="10" fill="none" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.2"/>
+  <text x="58" y="66" fill="#d4b375" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2.4">HALOFORGE ENGINEERING SPEC</text>
+  <text x="58" y="104" fill="#f6f4ee" font-family="Plus Jakarta Sans,Segoe UI,Arial,sans-serif" font-size="28" font-weight="700">Halo-Lit Metal Logo Optics: Matte Wall vs. Polished Marble &amp; Porcelain Slab</text>
+  <text x="58" y="132" fill="#a8a69e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15">Specular LED reflection control: frosted opal rear diffuser, 22–28 mm standoff calibration, and masonry anchor isolation</text>
+  <line x1="58" y1="152" x2="1142" y2="152" stroke="#ffffff" stroke-opacity="0.12"/>
+  
+  <!-- LEFT PANEL: UNDIFFUSED / TOO CLOSE ON POLISHED MARBLE -->
+  <rect x="58" y="176" width="520" height="446" rx="8" fill="#1a1c1b" stroke="#f87171" stroke-opacity="0.45"/>
+  <text x="82" y="210" fill="#fca5a5" font-family="Inter,Arial,sans-serif" font-size="15.5" font-weight="700">RISK · Open LEDs Too Close to Glossy Stone (Hot-Spotting)</text>
+  <!-- Polished dark marble slab -->
+  <rect x="92" y="242" width="54" height="306" fill="#23292d" stroke="#7c8a96" stroke-width="1.5"/>
+  <path d="M 98 265 L 140 315 M 102 350 L 142 390 M 96 445 L 144 495" stroke="#94a3b8" stroke-opacity="0.35" stroke-width="1.5"/>
+  <text x="119" y="395" fill="#cbd5e1" font-family="Inter,Arial" font-size="11.5" transform="rotate(-90 119 395)" text-anchor="middle">POLISHED MARBLE / PORCELAIN</text>
+  <!-- Mirror reflection band -->
+  <rect x="146" y="242" width="6" height="306" fill="#bae6fd" fill-opacity="0.35"/>
+  <!-- Open LED letter mounted too close (8mm) -->
+  <rect x="172" y="302" width="38" height="176" rx="3" fill="url(#gold)" stroke="#f8e3b0" stroke-width="1.3"/>
+  <!-- Visible discrete LED diodes + sharp specular dots -->
+  <circle cx="168" cy="326" r="4.5" fill="#fffbeb"/>
+  <circle cx="168" cy="364" r="4.5" fill="#fffbeb"/>
+  <circle cx="168" cy="402" r="4.5" fill="#fffbeb"/>
+  <circle cx="168" cy="440" r="4.5" fill="#fffbeb"/>
+  <circle cx="152" cy="326" r="6" fill="#fde047" fill-opacity="0.85"/>
+  <circle cx="152" cy="364" r="6" fill="#fde047" fill-opacity="0.85"/>
+  <circle cx="152" cy="402" r="6" fill="#fde047" fill-opacity="0.85"/>
+  <circle cx="152" cy="440" r="6" fill="#fde047" fill-opacity="0.85"/>
+  <!-- Reflected glare ray to observer -->
+  <path d="M 164 364 L 149 364 L 285 282" fill="none" stroke="#f87171" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="294" cy="276" r="10" fill="none" stroke="#fca5a5" stroke-width="1.8"/>
+  <circle cx="294" cy="276" r="3" fill="#fca5a5"/>
+  <text x="314" y="280" fill="#fca5a5" font-family="Inter,Arial" font-size="12.5" font-weight="600">Visitor sees bright LED dots</text>
+  <text x="314" y="298" fill="#a8a69e" font-family="Inter,Arial" font-size="11.5">mirroring off glossy marble glaze</text>
+  <!-- Callouts -->
+  <text x="236" y="352" fill="#e2e8f0" font-family="Inter,Arial" font-size="12.5" font-weight="600">8–10 mm gap + open rear back</text>
+  <text x="236" y="372" fill="#a8a69e" font-family="Inter,Arial" font-size="12">• Bare diodes reflect as harsh pinpoints</text>
+  <text x="236" y="392" fill="#a8a69e" font-family="Inter,Arial" font-size="12">• High risk of thermal/drill chipping</text>
+  <text x="236" y="412" fill="#a8a69e" font-family="Inter,Arial" font-size="12">  when hammering brittle stone slabs</text>
+  <rect x="86" y="560" width="464" height="44" rx="5" fill="#2a1d1d" stroke="#f87171" stroke-opacity="0.35"/>
+  <text x="104" y="587" fill="#fecaca" font-family="Inter,Arial" font-size="12.5">Avoid hammer-mode drilling &amp; bare un-diffused back trays on glossy stone.</text>
+
+  <!-- RIGHT PANEL: DIFFUSED OPAL BACK + CALIBRATED STANDOFF -->
+  <rect x="622" y="176" width="520" height="446" rx="8" fill="#1a1c1b" stroke="#d4b375" stroke-opacity="0.5"/>
+  <text x="646" y="210" fill="#ebd29b" font-family="Inter,Arial,sans-serif" font-size="15.5" font-weight="700">ENGINEERED · 10 mm Opal Diffuser + 22–28 mm Standoff</text>
+  <!-- Polished marble slab + plywood backing -->
+  <rect x="652" y="242" width="26" height="306" fill="#3a3d3b" stroke="#666"/>
+  <rect x="678" y="242" width="32" height="306" fill="#23292d" stroke="#7c8a96" stroke-width="1.5"/>
+  <text x="694" y="395" fill="#cbd5e1" font-family="Inter,Arial" font-size="11" transform="rotate(-90 694 395)" text-anchor="middle">MARBLE + BACKER</text>
+  <!-- Soft wide diffused halo wash -->
+  <ellipse cx="728" cy="390" rx="46" ry="126" fill="url(#halo)"/>
+  <!-- Standoff pins with silicone sleeve through diamond-cored hole -->
+  <line x1="664" y1="332" x2="778" y2="332" stroke="#cbd5e1" stroke-width="5"/>
+  <line x1="664" y1="448" x2="778" y2="448" stroke="#cbd5e1" stroke-width="5"/>
+  <rect x="704" y="324" width="12" height="16" rx="2" fill="#34d399"/>
+  <rect x="704" y="440" width="12" height="16" rx="2" fill="#34d399"/>
+  <!-- 304 Stainless letter + thick frosted 10mm opal rear diffuser -->
+  <rect x="764" y="304" width="14" height="172" rx="3" fill="#fff7e0" stroke="#fde68a" stroke-width="1.2"/>
+  <rect x="778" y="302" width="38" height="176" rx="3" fill="url(#gold)" stroke="#f8e3b0" stroke-width="1.5"/>
+  <!-- Callouts -->
+  <line x1="771" y1="312" x2="852" y2="278" stroke="#fde68a" stroke-width="1"/>
+  <text x="858" y="276" fill="#f6f4ee" font-family="Inter,Arial" font-size="13" font-weight="600">10 mm Frosted Opal Diffuser</text>
+  <text x="858" y="294" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Blends diodes into one soft ribbon</text>
+  <line x1="744" y1="364" x2="852" y2="354" stroke="#ebd29b" stroke-width="1"/>
+  <text x="858" y="352" fill="#ebd29b" font-family="Inter,Arial" font-size="13" font-weight="600">22–28 mm Standoff Test Range</text>
+  <text x="858" y="370" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Spread soft glow; test dimmer level</text>
+  <line x1="712" y1="448" x2="852" y2="432" stroke="#34d399" stroke-width="1"/>
+  <text x="858" y="430" fill="#6ee7b7" font-family="Inter,Arial" font-size="13" font-weight="600">Diamond Core + Neutral Silicone</text>
+  <text x="858" y="448" fill="#a8a69e" font-family="Inter,Arial" font-size="12">Zero-hammer drill; optional acrylic</text>
+  <text x="858" y="466" fill="#a8a69e" font-family="Inter,Arial" font-size="12">panel cuts stone holes from 24 to 4–6</text>
+  <rect x="650" y="560" width="464" height="44" rx="5" fill="#182620" stroke="#34d399" stroke-opacity="0.4"/>
+  <text x="668" y="587" fill="#a7f3d0" font-family="Inter,Arial" font-size="12.5">Tip: For ultra-glossy dark marble, matte-back acrylic or dimmer controls glare.</text>
+
+  <line x1="58" y1="652" x2="1142" y2="652" stroke="#ffffff" stroke-opacity="0.10"/>
+  <text x="58" y="678" fill="#8e8d86" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="12.5">haloforgesigns.com · 304 Stainless Steel Architectural Signage · Reference Blueprint (Exact dimensions confirmed on tailored CAD proof)</text>
+</svg>
